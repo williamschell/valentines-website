@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>chlobaby</title>
+  <link rel="icon" type="image/png" href="icon.png">
+
+  <style>
+    body {
+	background-image: url("pretty background.jpg");
+	background-size: cover;
+	background-position: center;
+   	background-repeat: no-repeat;
+
+  	height: 100vh;
+  	margin: 0;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	font-family: "Comic Sans MS", "Arial Rounded MT Bold", sans-serif;
+    }
+
+
+    .card {
+ 	background-image: url("butterfly.jpg");
+ 	background-size: cover;
+ 	background-position: center;
+ 	background-repeat: no-repeat;
+
+ 	padding: 40px;
+ 	border-radius: 25px;
+	text-align: center;
+	max-width: 420px;
+	box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+	animation: pop 0.6s ease;
+	}
+
+
+    h1 {
+      color: #ffb6c1;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #ffb6c1;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+      background: #ff2f5e;
+      transform: scale(1.05);
+    }
+
+    .coords {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #333;
+      display: none;
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0.8);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>hi lovely lady</h1>
+    <p>
+      i have an important question for you...
+    </p>
+
+    <button onclick="reveal()">"ooo william what could it be?!"</button>
+
+    <div class="coords" id="coords">
+      ig you'll have to find out for yourself...<br><br>
+      <strong>X:</strong> 123<br>
+      <strong>Y:</strong> 64<br>
+      <strong>Z:</strong> -456<br><br>
+    </div>
+  </div>
+
+  <script>
+    function reveal() {
+      document.getElementById("coords").style.display = "block";
+    }
+  </script>
+</body>
+</html>
